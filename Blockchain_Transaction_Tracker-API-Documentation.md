@@ -7,7 +7,7 @@ Blockchain_Transaction_Tracker API can be used to query information about the hi
 You can use etherscan.io API key for free. See fair usage limits below:
 
     Requests are limited to 5 calls per second.
-    Max number of API calls: 100,000 per day.
+    Max number of API calls: 100,000 calls per day.
 
 ## API Index
 ### Servers
