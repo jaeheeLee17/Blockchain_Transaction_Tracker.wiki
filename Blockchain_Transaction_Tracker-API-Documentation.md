@@ -35,6 +35,7 @@ An API token must be provided in the .env file for all methods.
 * [getEtherBalance](#get-ether-balance)
 * [getTokenBalanceList](#get-token-balance-list)
 * [postTokenTxChainWithAddress](#post-TokenTxChain-with-address)
-* [postBlockInfo](#post-block-info)
-You can find the detailed information about above APIs through the following link:
+* [postBlockInfo](#post-block-info)   
+
+You can find the detailed information about above APIs through the following link:   
 [Blockchain_Transaction_Tracker_API_Doc](https://documenter.getpostman.com/view/19186031/Uz59NeXp)
