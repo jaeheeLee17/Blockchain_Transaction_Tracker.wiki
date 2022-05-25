@@ -19,7 +19,7 @@ Ropsten Testnet | https://ropsten.etherscan.io/
 Kovan Testnet | https://kovan.etherscan.io/
 Rinkeby Testnet | https://rinkeby.etherscan.io/
 
-## API Methods
+## API Methods Documentation
 An API token must be provided in the .env file for all methods.
 * [getLatestEtherPrice](#get-latest-ether-price)
 * [postEthSupplyCount](#post-eth-supply-count)
@@ -36,4 +36,5 @@ An API token must be provided in the .env file for all methods.
 * [getTokenBalanceList](#get-token-balance-list)
 * [postTokenTxChainWithAddress](#post-TokenTxChain-with-address)
 * [postBlockInfo](#post-block-info)
-
+You can find the detailed information about above APIs through the following link:
+[Blockchain_Transaction_Tracker_API_Doc](https://documenter.getpostman.com/view/19186031/Uz59NeXp)
