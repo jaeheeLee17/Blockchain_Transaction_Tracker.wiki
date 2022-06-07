@@ -21,7 +21,7 @@ Rinkeby Testnet | https://rinkeby.etherscan.io/
 
 ## API Methods Documentation
 An API token must be provided in the .env file for all methods.
-* [getLatestEtherPrice](https://documenter.getpostman.com/view/19186031/Uz59NeXp#6951c54e-37ea-4a27-aac3-551d2bbb02a8)
+* [getLatestEtherPrice](#get-latest-ether-price)
 * [postEthSupplyCount](https://documenter.getpostman.com/view/19186031/Uz59NeXp#dcc12755-be77-4818-bee0-0390739b2568)
 * [getGasPriceStats](https://documenter.getpostman.com/view/19186031/Uz59NeXp#3f5cc250-fa18-4364-a222-b20965f8830f)
 * [getTransactionInfo](https://documenter.getpostman.com/view/19186031/Uz59NeXp#3d358b74-1400-495d-bf8c-894b48220e58)
